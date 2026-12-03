@@ -35,18 +35,18 @@ If the screen remains black on boot or gets stuck before loading the OS, follow 
 3. **Hard reset:** Hold the power button for 30 seconds to drain residual power (this does not delete any data).
 4. **Download the HP BIOS recovery tool:** For this model (`HP Laptop 15-dw3004nl`), download the official HP SoftPaq package (`sp155621.exe`) from HP's FTP server:
    `https://ftp.hp.com/pub/softpaq/sp155501-156000/sp155621.exe`
-   > [!IMPORTANT]
-   > You need a working **Windows PC** and a **USB flash drive** (4 GB to 32 GB) for steps 5 and 6.
+> [!WARNING]
+> You need a working **Windows PC** and a **USB flash drive** (4 GB to 32 GB) for steps 5 and 6.
 5. **Format the USB stick (MBR + FAT32):**
-   > [!CAUTION]
-   > **THIS ERASES ALL FILES ON THE USB STICK. PROCEED WITH CAUTION.**
+> [!CAUTION]
+> **THIS ERASES ALL FILES ON THE USB STICK. PROCEED WITH CAUTION.**
    
    Open **Command Prompt (CMD) as Administrator** on Windows, type `diskpart`, and run the following commands:
    ```text
    list disk
    ```
-   > [!NOTE]
-   > Replace `X` with the disk number of your USB stick from the list above.
+> [!NOTE]
+> Replace `X` with the disk number of your USB stick from the list above.
    ```text
    select disk X
    clean
