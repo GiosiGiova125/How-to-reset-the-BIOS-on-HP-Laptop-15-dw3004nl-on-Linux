@@ -1,0 +1,1 @@
+# How-to-reset-the-BIOS-on-HP-Laptop-15-dw3004nl-on-Linux
